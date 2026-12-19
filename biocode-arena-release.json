@@ -1,0 +1,20 @@
+{
+  "artifact_hash_scheme": "tree-v2-executable",
+  "artifact_sha256": "32650ea651b6fa8bd3e78772ad7d9a32d41ecfbf7bbef990c8a09399ae908c8e",
+  "bench": "assembly",
+  "provenance": {
+    "backend": "agy",
+    "cli_version": "1.6.1",
+    "context": "none",
+    "development_id": "20261218T192311372085_assembly_agy_agent",
+    "development_returncode": 0,
+    "development_status": "ok",
+    "harness_sha256": "1adbd1e1d444e9f2dbb9a16e54f4ffe4e33319e86a11d7f45aab87ba4979fb77",
+    "mode": "agent",
+    "model": "gemini-helium-xhigh",
+    "prompt_sha256": "4adfad4d004e96d94b9b43145750ad98b0b7fe5c3978bd667ac29ef643243227",
+    "reasoning_effort": null
+  },
+  "schema_version": 1,
+  "software": "LoomDBG"
+}
